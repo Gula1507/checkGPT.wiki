@@ -2,7 +2,7 @@ Willkommen im offiziellen Wiki von Check GPT. Diese Seite dokumentiert die Metho
 
 # 1. Berechnungsmethodik
 
-Da Anbieter wie OpenAI keine Echtzeit-Daten über den Stromverbrauch ihrer Server bereitstellen, nutzt Check GPT XXX validierte Schätzwege, um Transparenz zu schaffen.
+Da Anbieter wie OpenAI keine Echtzeit-Daten über den Stromverbrauch ihrer Server bereitstellen, nutzt CheckGPT validierte Schätzwege, um Transparenz zu schaffen.
 
 ### A. Community-Schätzung (Standard)
 Diese Methode basiert auf akademischer Forschung zur Energieeffizienz von Large Language Models und orientiert sich an der EcoLogits-Methodik, die Modelle als Mixture-of-Experts (MoE) betrachtet und den Energieverbrauch tokenbasiert schätzt.
