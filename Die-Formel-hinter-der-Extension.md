@@ -34,6 +34,8 @@ Weitere Vergleichswerte, die z. B. in C02-Rechnern auftauchen:
 - Sonstiger Konsum
 - Ernährung
 
+Durchschnittlicher CO2-Fußabdruck pro Person (Stand: 2025/2026): 10,4 Tonnen CO2-Äquivalenten pro Jahr [[7]](#[7])
+
 # 3. Features der Extension
 
 * **Echtzeit-Tracking**: Schätzung des Verbrauchs sofort nach Abschluss der Antwort.
@@ -58,4 +60,5 @@ Schau [hier nach](https://github.com/Gula1507/checkGPT/wiki/Privacy) oder öffne
 > <a id="[3]"></a>[3] Lacoste, A., Luccioni, A., Schmidt, V., & Dandres, T. (2019). Quantifying the carbon emissions of machine learning. arXiv preprint arXiv:1910.09700. https://doi.org/10.48550/arXiv.1910.09700 <br/>
 <a id="[4]"></a>[4] Luccioni, A. S., Viguier, S., & Ligozat, A. L. (2023). Estimating the carbon footprint of bloom, a 176b parameter language model. Journal of machine learning research, 24(253), 1-15. https://doi.org/10.48550/arXiv.2211.02001 <br/>
 <a id="[5]"></a>[5] Semianalysis. 2023. Peeling the Onion’s Layers: Large Language Models. https://newsletter.semianalysis.com/p/peeling-the-onions-layers-large-language <br/>
-<a id="[6]"></a>[6] Luccioni, S., Jernite, Y., & Strubell, E. (2024, June). Power hungry processing: Watts driving the cost of AI deployment?. In Proceedings of the 2024 ACM conference on fairness, accountability, and transparency (pp. 85-99). https://doi.org/10.1145/3630106.3658542
+<a id="[6]"></a>[6] Luccioni, S., Jernite, Y., & Strubell, E. (2024, June). Power hungry processing: Watts driving the cost of AI deployment?. In Proceedings of the 2024 ACM conference on fairness, accountability, and transparency (pp. 85-99). https://doi.org/10.1145/3630106.3658542 <br/>
+<a id="[6]"></a>[7] Umweltbundesamt (2025). Durchschnittlicher CO₂-Fußabdruck pro Kopf in Deutschland. Umweltbundesamt. https://www.umweltbundesamt.de/bild/durchschnittlicher-co2-fussabdruck-pro-kopf-in
