@@ -46,9 +46,9 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 #### **Fragen zum Datenschutz?**
 Schau in hier nach oder öffne ein Issue!
 
----
 
-### Quellen (APA)
+
+## 5. Quellen (APA)
 
 > <a id="[1]"></a>[1] Iea. [n. d.]. Electricity 2024 – analysis. https://www.iea.org/reports/electricity-2024 <br/>
 > <a id="[2]"></a>[2] Graves, N., Larrieu, V., Zhang, Y. T., Peng, J., Nagaraj Rao, V., Liu, Y., & Monroy-Hernández, A. (2025, April). GPTFootprint: Increasing Consumer Awareness of the Environmental Impacts of LLMs. In Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1-16). https://doi.org/10.48550/arXiv.2505.24107 <br/>
