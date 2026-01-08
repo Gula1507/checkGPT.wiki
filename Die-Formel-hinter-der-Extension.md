@@ -32,7 +32,10 @@ Diese Schätzung basiert auf einen Blogpost von OpenAI-CEO Sam Altman, wonach ei
 [Würde ich eher gesagt weglassen weil's nichts wirklich aussagt]
 
 
-### C. Akademische Schätzung (2,9 Wh pro Prompt)
+### C. Akademische Schätzung
+
+> 2,9 Wh pro Prompt
+
 Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlichen Wertes von 2,9 Wh Energie pro Prompt [[1]](#[1]), [[2]](#[2]). Die Größe von Anfragen und Antworten beeinflusst zwar den Energieverbrauch [[3]](#[3]), aber um diese Variablen zu bestimmen, wäre der Zugriff auf Benutzerabfragen notwendig. Um Sicherheits- und Datenschutzbedenken zu reduzieren, haben wir uns entschieden, Durchschnittswerte pro Anfrage zu verwenden. Ähnliche Methoden zur Ermittlung der CO<sub>2</sub>-Emissionen von LLMs auf Basis von Durchschnittswerten pro Anfrage sind gängige Praxis bei der Bewertung der Umweltauswirkungen von Modellen [[4]](#[4]), [[5]](#[5]). Selbst Studien, die zwischen verschiedenen Anfragetypen differenzieren, zeigen jedoch, dass die Textgenerierung und -zusammenfassung, die beiden für GPTFootprint relevanten Typen, einen vergleichbaren durchschnittlichen Energieverbrauch pro Anfrage aufweisen [[6]](#[6]).
 
 **Weitere Schätzwerte:**
