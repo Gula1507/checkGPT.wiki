@@ -30,13 +30,13 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 | 💡 **Glühbirne (60W)** | - | Entspricht der Laufzeit einer klassischen 60W Birne | [-] |
 | 📱 **Smartphone-Ladung** | - | Kapazität eines Standard-Akkus (3500mAh bei 3.7V) | [-] |
 
-## 4. Features der Extension
+## 3. Features der Extension
 
 * **Echtzeit-Tracking**: Schätzung des Verbrauchs sofort nach Abschluss der Antwort.
 * **Privacy-Modus**: Standardmäßig aktiv – keine Inhaltsanalyse, nur Durchschnittswerte.
 * **Movable Interface**: Das Overlay kann frei auf dem Bildschirm positioniert werden.
 
-## 5. Wichtige Hinweise und Annahmen
+## 4. Wichtige Hinweise und Annahmen
 
 * **Schätzcharakter**: Da die genauen Hardware-Spezifikationen unter Verschluss liegen, handelt es sich um mathematische Näherungswerte.
 * **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
