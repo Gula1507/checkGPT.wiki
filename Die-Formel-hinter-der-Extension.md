@@ -72,7 +72,7 @@ Um die CO₂-Emissionen zu berechnen, wird der spezifische CO₂-Emissionsfaktor
 * **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
 * **Hardware-Annahme**: Moderne GPU-Cluster (z. B. NVIDIA H100-Klasse), hohe Parallelisierung, Batch-Inference
 
-Nicht enthalten:
+**Nicht enthalten**:
 Training, Hardware-Herstellung („embodied energy“) und Endgeräte der Nutzer:innen
 
 ### **Fragen zum Datenschutz?**
