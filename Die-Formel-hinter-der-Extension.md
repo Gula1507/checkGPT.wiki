@@ -69,8 +69,7 @@ Training, Hardware-Herstellung („embodied energy“) und Endgeräte der Nutzer
 
 # 4. Diskussion
 
-<img width="809" height="606" alt="image" src="https://github.com/user-attachments/assets/7a25c2e3-44c1-4aad-8cf1-2fcc7f14e1ae" /> <br/>
-Energieverbrauch in Wattstunden (Wh) für Llama2-70B bei unterschiedlichen Anforderungslängen, Frequenzen und Modellparallelität bei mittlerer Systemauslastung (2K Token pro Sekunde) [[10]](#[10]).
+> **Vorschlag:** Tasks klassifizieren, möglich?
 
 <img width="741" height="230" alt="image" src="https://github.com/user-attachments/assets/540051f6-cc05-405e-9bb9-87ae8b6a2959" /> <br/>
 Art der Aufgabe korreliert stark mit den Emissionen [[6]](#[6]).
@@ -89,9 +88,8 @@ Art der Aufgabe korreliert stark mit den Emissionen [[6]](#[6]).
 * **Spezialisiertes BERT-Modell:** 0,32g CO₂
 * **Allzweck-Modelle:** 2,66g (Flan-T5-XL) bzw. 4,67g (BLOOMz-7B) (ca. 14-mal mehr)
 
-**Vorschlag:**
-* **Klassifizierung der 
-
+<img width="809" height="606" alt="image" src="https://github.com/user-attachments/assets/7a25c2e3-44c1-4aad-8cf1-2fcc7f14e1ae" /> <br/>
+Energieverbrauch in Wattstunden (Wh) für Llama2-70B bei unterschiedlichen Anforderungslängen, Frequenzen und Modellparallelität bei mittlerer Systemauslastung (2K Token pro Sekunde) [[10]](#[10]).
 
 # 5. Fragen zum Datenschutz?
 Ein Blick in die [Q&A](https://github.com/Gula1507/checkGPT/wiki/Privacy) lohnt sich oft! Nichts gefunden? Dann erstelle gerne ein [Issue](https://github.com/Gula1507/checkGPT/issues).
