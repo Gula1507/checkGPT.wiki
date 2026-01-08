@@ -12,7 +12,7 @@ Energieverbrauch pro Token:
 energyPerToken = α × aktiveParameter + β
 
 Gesamtenergie:
-totalEnergy = Tokens × energyPerToken × PUE
+totalEnergy = OutputTokens × energyPerToken × PUE
 
 #### **Parameter-Details:**
 α (Alpha) = 8,91 × 10⁻⁵ Wh pro Token und Milliarde aktiver Parameter
