@@ -39,8 +39,6 @@ Token-Schätzung: 1 Token ≈ 4 Zeichen ≈ 0,75 Wörter
 
 ### C. Sam Altman’s Schätzung
 Diese Schätzung basiert auf einen Blogpost von OpenAI-CEO Sam Altman, wonach eine durchschnittliche ChatGPT-Anfrage etwa 0,34 Wh Strom verbraucht.
-[Würde ich eher gesagt weglassen weil's nichts wirklich aussagt]
-
 
 
 
