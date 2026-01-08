@@ -51,9 +51,7 @@ Um die CO₂-Emissionen zu berechnen, wird der Strommix-Faktor (spezifischer CO�
 * **Hardware-Annahme**: XXXXXXXX
 
 ### **Fragen zum Datenschutz?**
-Schau [hier nach](https://github.com/Gula1507/checkGPT/wiki/Privacy) oder öffne ein Issue!
-
-
+Ein Blick in die [Q&A](https://github.com/Gula1507/checkGPT/wiki/Privacy) lohnt sich oft! Nichts gefunden? Dann erstelle gerne ein [Issue](https://github.com/Gula1507/checkGPT/issues).
 
 # 5. Quellen (APA)
 
