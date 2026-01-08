@@ -1,1 +1,58 @@
-# Welcome to the checkGPT wiki!
+# Check GPT Wiki: Die Formel hinter der Extension
+
+Willkommen im offiziellen Wiki von Check GPT. Diese Seite dokumentiert die Methodik, mit der wir den Energieverbrauch eines (durchschnittlichen) Prompts von ChatGPT messen und in verständliche Alltagsmetriken übersetzen.
+
+## 1. Berechnungsmethodik
+
+Da Anbieter wie OpenAI keine Echtzeit-Daten über den Stromverbrauch ihrer Server bereitstellen, nutzt Check GPT XXX validierte Schätzwege, um Transparenz zu schaffen.
+
+### A. Community-Schätzung (Standard)
+Diese Methode basiert auf akademischer Forschung und der **XX-Methodik** [XXX].
+
+#### **Die Formel:**
+XXXXXX
+
+#### **Parameter-Details:**
+* **PARAMETER_A**: $XXXX \cdot 10^{-5}$
+
+### B. Sam Altman’s Schätzung
+...
+
+### C. Akademische Schätzung (2,9 Wh Energie pro Prompt)
+Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlichen Wertes von 2,9 Wh Energie pro Prompt [[1]](#[1]), [[2]](#[2]). Die Größe von Anfragen und Antworten beeinflusst zwar den Energieverbrauch [[3]](#[3]), aber um diese Variablen zu bestimmen, wäre der Zugriff auf Benutzerabfragen notwendig. Um Sicherheits- und Datenschutzbedenken zu reduzieren, haben wir uns entschieden, Durchschnittswerte pro Anfrage zu verwenden. Ähnliche Methoden zur Ermittlung der CO<sub>2</sub>-Emissionen von LLMs auf Basis von Durchschnittswerten pro Anfrage sind gängige Praxis bei der Bewertung der Umweltauswirkungen von Modellen [[4]](#[4]), [[5]](#[5]). Selbst Studien, die zwischen verschiedenen Anfragetypen differenzieren, zeigen jedoch, dass die Textgenerierung und -zusammenfassung, die beiden für GPTFootprint relevanten Typen, einen vergleichbaren durchschnittlichen Energieverbrauch pro Anfrage aufweisen [[6]](#[6]).
+
+## 2. Alltagsvergleiche
+
+Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den Verbrauch in bekannte Aktivitäten um:
+
+| Aktivität | Schätzwert | Methodik | Quelle |
+| :--- | :--- | :--- | :--- |
+| 💡 **Glühbirne (60W)** | - | Entspricht der Laufzeit einer klassischen 60W Birne | [-] |
+| 📱 **Smartphone-Ladung** | - | Kapazität eines Standard-Akkus (3500mAh bei 3.7V) | [-] |
+
+## 4. Features der Extension
+
+* **Echtzeit-Tracking**: Schätzung des Verbrauchs sofort nach Abschluss der Antwort.
+* **Privacy-Modus**: Standardmäßig aktiv – keine Inhaltsanalyse, nur Durchschnittswerte.
+* **Movable Interface**: Das Overlay kann frei auf dem Bildschirm positioniert werden.
+
+## 5. Wichtige Hinweise und Annahmen
+
+* **Schätzcharakter**: Da die genauen Hardware-Spezifikationen unter Verschluss liegen, handelt es sich um mathematische Näherungswerte.
+* **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
+* **Hardware-Annahme**: Wir gehen von Clustern mit 8 GPUs (80GB VRAM) und 4-bit Quantisierung aus.
+
+
+#### **Fragen zum Datenschutz?**
+Schau in hier nach oder öffne ein Issue!
+
+---
+
+### Quellen (APA)
+
+> <a id="[1]"></a>[1] Iea. [n. d.]. Electricity 2024 – analysis. https://www.iea.org/reports/electricity-2024 <br/>
+> <a id="[2]"></a>[2] Graves, N., Larrieu, V., Zhang, Y. T., Peng, J., Nagaraj Rao, V., Liu, Y., & Monroy-Hernández, A. (2025, April). GPTFootprint: Increasing Consumer Awareness of the Environmental Impacts of LLMs. In Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1-16). https://doi.org/10.48550/arXiv.2505.24107 <br/>
+> <a id="[3]"></a>[3] Lacoste, A., Luccioni, A., Schmidt, V., & Dandres, T. (2019). Quantifying the carbon emissions of machine learning. arXiv preprint arXiv:1910.09700. https://doi.org/10.48550/arXiv.1910.09700 <br/>
+<a id="[4]"></a>[4] Luccioni, A. S., Viguier, S., & Ligozat, A. L. (2023). Estimating the carbon footprint of bloom, a 176b parameter language model. Journal of machine learning research, 24(253), 1-15. https://doi.org/10.48550/arXiv.2211.02001 <br/>
+<a id="[5]"></a>[5] Semianalysis. 2023. Peeling the Onion’s Layers: Large Language Models. https://newsletter.semianalysis.com/p/peeling-the-onions-layers-large-language <br/>
+<a id="[6]"></a>[6] Luccioni, S., Jernite, Y., & Strubell, E. (2024, June). Power hungry processing: Watts driving the cost of AI deployment?. In Proceedings of the 2024 ACM conference on fairness, accountability, and transparency (pp. 85-99). https://doi.org/10.1145/3630106.3658542
