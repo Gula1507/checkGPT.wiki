@@ -26,7 +26,9 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 | Aktivität | Schätzwert | Methodik | Quelle |
 | :--- | :--- | :--- | :--- |
 | 💡 **Glühbirne (60W)** | - | Entspricht der Laufzeit einer klassischen 60W Birne | [-] |
-| 📱 **Smartphone-Ladung** | - | Kapazität eines Standard-Akkus (3500mAh bei 3.7V) | [-] |
+| 📱 **Smartphone-Ladung** | - | Kapazität eines Standard-Akkus | [-] |
+
+Weitere Vergleiche, die von C02-Rechner abgefragt werden
 
 # 3. Features der Extension
 
