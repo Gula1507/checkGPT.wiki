@@ -11,10 +11,10 @@ Diese Methode basiert auf akademischer Forschung und der **XX-Methodik** [XXX].
 XXXXXX
 
 #### **Parameter-Details:**
-* **PARAMETER_A**: $XXXX \cdot 10^{-5}$
+XXXXXX
 
 ### B. Sam Altman’s Schätzung
-...
+XXXXXX
 
 ### C. Akademische Schätzung (2,9 Wh Energie pro Prompt)
 Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlichen Wertes von 2,9 Wh Energie pro Prompt [[1]](#[1]), [[2]](#[2]). Die Größe von Anfragen und Antworten beeinflusst zwar den Energieverbrauch [[3]](#[3]), aber um diese Variablen zu bestimmen, wäre der Zugriff auf Benutzerabfragen notwendig. Um Sicherheits- und Datenschutzbedenken zu reduzieren, haben wir uns entschieden, Durchschnittswerte pro Anfrage zu verwenden. Ähnliche Methoden zur Ermittlung der CO<sub>2</sub>-Emissionen von LLMs auf Basis von Durchschnittswerten pro Anfrage sind gängige Praxis bei der Bewertung der Umweltauswirkungen von Modellen [[4]](#[4]), [[5]](#[5]). Selbst Studien, die zwischen verschiedenen Anfragetypen differenzieren, zeigen jedoch, dass die Textgenerierung und -zusammenfassung, die beiden für GPTFootprint relevanten Typen, einen vergleichbaren durchschnittlichen Energieverbrauch pro Anfrage aufweisen [[6]](#[6]).
@@ -38,11 +38,10 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 
 * **Schätzcharakter**: Da die genauen Hardware-Spezifikationen unter Verschluss liegen, handelt es sich um mathematische Näherungswerte.
 * **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
-* **Hardware-Annahme**: Wir gehen von Clustern mit 8 GPUs (80GB VRAM) und 4-bit Quantisierung aus.
-
+* **Hardware-Annahme**: XXXXXXXX
 
 ### **Fragen zum Datenschutz?**
-Schau in [hier nach](https://github.com/Gula1507/checkGPT/wiki/Privacy) oder öffne ein Issue!
+Schau [hier nach](https://github.com/Gula1507/checkGPT/wiki/Privacy) oder öffne ein Issue!
 
 
 
