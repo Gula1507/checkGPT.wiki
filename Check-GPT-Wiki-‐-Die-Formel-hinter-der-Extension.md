@@ -1,8 +1,6 @@
-# Check GPT Wiki: Die Formel hinter der Extension
-
 Willkommen im offiziellen Wiki von Check GPT. Diese Seite dokumentiert die Methodik, mit der wir den Energieverbrauch eines (durchschnittlichen) Prompts von ChatGPT messen und in verständliche Alltagsmetriken übersetzen.
 
-## 1. Berechnungsmethodik
+# 1. Berechnungsmethodik
 
 Da Anbieter wie OpenAI keine Echtzeit-Daten über den Stromverbrauch ihrer Server bereitstellen, nutzt Check GPT XXX validierte Schätzwege, um Transparenz zu schaffen.
 
@@ -21,7 +19,7 @@ XXXXXX
 ### C. Akademische Schätzung (2,9 Wh Energie pro Prompt)
 Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlichen Wertes von 2,9 Wh Energie pro Prompt [[1]](#[1]), [[2]](#[2]). Die Größe von Anfragen und Antworten beeinflusst zwar den Energieverbrauch [[3]](#[3]), aber um diese Variablen zu bestimmen, wäre der Zugriff auf Benutzerabfragen notwendig. Um Sicherheits- und Datenschutzbedenken zu reduzieren, haben wir uns entschieden, Durchschnittswerte pro Anfrage zu verwenden. Ähnliche Methoden zur Ermittlung der CO<sub>2</sub>-Emissionen von LLMs auf Basis von Durchschnittswerten pro Anfrage sind gängige Praxis bei der Bewertung der Umweltauswirkungen von Modellen [[4]](#[4]), [[5]](#[5]). Selbst Studien, die zwischen verschiedenen Anfragetypen differenzieren, zeigen jedoch, dass die Textgenerierung und -zusammenfassung, die beiden für GPTFootprint relevanten Typen, einen vergleichbaren durchschnittlichen Energieverbrauch pro Anfrage aufweisen [[6]](#[6]).
 
-## 2. Alltagsvergleiche
+# 2. Alltagsvergleiche
 
 Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den Verbrauch in bekannte Aktivitäten um:
 
@@ -30,25 +28,25 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 | 💡 **Glühbirne (60W)** | - | Entspricht der Laufzeit einer klassischen 60W Birne | [-] |
 | 📱 **Smartphone-Ladung** | - | Kapazität eines Standard-Akkus (3500mAh bei 3.7V) | [-] |
 
-## 3. Features der Extension
+# 3. Features der Extension
 
 * **Echtzeit-Tracking**: Schätzung des Verbrauchs sofort nach Abschluss der Antwort.
 * **Privacy-Modus**: Standardmäßig aktiv – keine Inhaltsanalyse, nur Durchschnittswerte.
 * **Movable Interface**: Das Overlay kann frei auf dem Bildschirm positioniert werden.
 
-## 4. Wichtige Hinweise und Annahmen
+# 4. Wichtige Hinweise und Annahmen
 
 * **Schätzcharakter**: Da die genauen Hardware-Spezifikationen unter Verschluss liegen, handelt es sich um mathematische Näherungswerte.
 * **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
 * **Hardware-Annahme**: Wir gehen von Clustern mit 8 GPUs (80GB VRAM) und 4-bit Quantisierung aus.
 
 
-#### **Fragen zum Datenschutz?**
+### **Fragen zum Datenschutz?**
 Schau in hier nach oder öffne ein Issue!
 
 
 
-## 5. Quellen (APA)
+# 5. Quellen (APA)
 
 > <a id="[1]"></a>[1] Iea. [n. d.]. Electricity 2024 – analysis. https://www.iea.org/reports/electricity-2024 <br/>
 > <a id="[2]"></a>[2] Graves, N., Larrieu, V., Zhang, Y. T., Peng, J., Nagaraj Rao, V., Liu, Y., & Monroy-Hernández, A. (2025, April). GPTFootprint: Increasing Consumer Awareness of the Environmental Impacts of LLMs. In Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1-16). https://doi.org/10.48550/arXiv.2505.24107 <br/>
