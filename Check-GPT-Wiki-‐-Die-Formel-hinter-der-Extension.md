@@ -42,7 +42,7 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 
 
 ### **Fragen zum Datenschutz?**
-Schau in hier nach oder öffne ein Issue!
+Schau in [hier nach](https://github.com/Gula1507/checkGPT/wiki/Privacy) oder öffne ein Issue!
 
 
 
