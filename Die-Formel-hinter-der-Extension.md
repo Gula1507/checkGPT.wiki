@@ -31,7 +31,7 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 # 3. Features der Extension
 
 * **Echtzeit-Tracking**: Schätzung des Verbrauchs sofort nach Abschluss der Antwort.
-* **Privacy-Modus**: Standardmäßig aktiv – keine Inhaltsanalyse, nur Durchschnittswerte.
+* **Privacy-Modus**: Standardmäßig aktiv: Keine Inhaltsanalyse, nur Durchschnittswerte.
 * **Movable Interface**: Das Overlay kann frei auf dem Bildschirm positioniert werden.
 
 # 4. Wichtige Hinweise und Annahmen
