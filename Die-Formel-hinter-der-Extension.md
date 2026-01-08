@@ -1,4 +1,4 @@
-Willkommen im offiziellen Wiki von Check GPT. Diese Seite dokumentiert die Methodik, mit der wir den Energieverbrauch eines (durchschnittlichen) Prompts von ChatGPT messen und in verständliche Alltagsmetriken übersetzen.
+Willkommen im offiziellen Wiki von CheckGPT. Diese Seite dokumentiert die Methodik, mit der wir den Energieverbrauch eines (durchschnittlichen) Prompts von ChatGPT messen und in verständliche Alltagsmetriken übersetzen.
 
 # 1. Berechnungsmethodik
 
