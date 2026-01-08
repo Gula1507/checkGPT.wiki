@@ -19,6 +19,10 @@ XXXXXX
 ### C. Akademische Schätzung (2,9 Wh pro Prompt)
 Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlichen Wertes von 2,9 Wh Energie pro Prompt [[1]](#[1]), [[2]](#[2]). Die Größe von Anfragen und Antworten beeinflusst zwar den Energieverbrauch [[3]](#[3]), aber um diese Variablen zu bestimmen, wäre der Zugriff auf Benutzerabfragen notwendig. Um Sicherheits- und Datenschutzbedenken zu reduzieren, haben wir uns entschieden, Durchschnittswerte pro Anfrage zu verwenden. Ähnliche Methoden zur Ermittlung der CO<sub>2</sub>-Emissionen von LLMs auf Basis von Durchschnittswerten pro Anfrage sind gängige Praxis bei der Bewertung der Umweltauswirkungen von Modellen [[4]](#[4]), [[5]](#[5]). Selbst Studien, die zwischen verschiedenen Anfragetypen differenzieren, zeigen jedoch, dass die Textgenerierung und -zusammenfassung, die beiden für GPTFootprint relevanten Typen, einen vergleichbaren durchschnittlichen Energieverbrauch pro Anfrage aufweisen [[6]](#[6]).
 
+**Weitere Schätzwerte:**
+
+* **0,4 kWh:** Generierung von 100 Seiten Inhalt aus einem trainierten Modell mit dem vollständigen GPT-3 175B [[7]](#[7]).
+
 # 2. Alltagsvergleiche
 
 Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den Verbrauch in bekannte Aktivitäten um:
@@ -34,9 +38,11 @@ Weitere Vergleichswerte, die z. B. in C0₂-Rechnern auftauchen:
 - Sonstiger Konsum
 - Ernährung
 
-Durchschnittlicher CO₂-Fußabdruck pro Person (Stand: 2025/2026): 10,4 Tonnen CO₂-Äquivalenten pro Jahr [[7]](#[7])
+Durchschnittlicher CO₂-Fußabdruck pro Person (Stand: 2025/2026): 10,4 Tonnen CO₂-Äquivalenten pro Jahr [[8]](#[8])
 
-Um die CO₂-Emissionen zu berechnen, wird der Strommix-Faktor (spezifischer CO₂-Emissionsfaktor) verwendet. Dieser gibt an, wie viel CO₂ pro erzeugter Kilowattstunde Strom ausgestoßen wird. In Deutschland lag dieser Wert im Jahr 2024 bei durchschnittlich 363g CO₂ pro kWh [[8]](#[8]).
+Um die CO₂-Emissionen zu berechnen, wird der spezifische CO₂-Emissionsfaktor für den deutschen Strommix verwendet. Dieser gibt an, wie viel CO₂ pro erzeugter Kilowattstunde Strom ausgestoßen wird. In Deutschland lag dieser Wert im Jahr 2024 bei durchschnittlich 363g CO₂ pro kWh [[9]](#[9]).
+
+
 
 # 3. Features der Extension
 
@@ -61,5 +67,6 @@ Ein Blick in die [Q&A](https://github.com/Gula1507/checkGPT/wiki/Privacy) lohnt 
 <a id="[4]"></a>[4] Luccioni, A. S., Viguier, S., & Ligozat, A. L. (2023). Estimating the carbon footprint of bloom, a 176b parameter language model. Journal of machine learning research, 24(253), 1-15. https://doi.org/10.48550/arXiv.2211.02001 <br/>
 <a id="[5]"></a>[5] Semianalysis. 2023. Peeling the Onion’s Layers: Large Language Models. https://newsletter.semianalysis.com/p/peeling-the-onions-layers-large-language <br/>
 <a id="[6]"></a>[6] Luccioni, S., Jernite, Y., & Strubell, E. (2024, June). Power hungry processing: Watts driving the cost of AI deployment?. In Proceedings of the 2024 ACM conference on fairness, accountability, and transparency (pp. 85-99). https://doi.org/10.1145/3630106.3658542 <br/>
-<a id="[6]"></a>[7] Umweltbundesamt (2025). Durchschnittlicher CO₂-Fußabdruck pro Kopf in Deutschland. Umweltbundesamt. https://www.umweltbundesamt.de/bild/durchschnittlicher-co2-fussabdruck-pro-kopf-in <br/>
-<a id="[6]"></a>[8] Icha, P., & Lauf, T. (2025). Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix in den Jahren 1990 - 2024. Umweltbundesamt. https://doi.org/10.60810/openumwelt-7844
+<a id="[7]"></a>[7] Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., ... & Amodei, D. (2020). Language models are few-shot learners. Advances in neural information processing systems, 33, 1877-1901. https://doi.org/10.48550/arXiv.2005.14165
+<a id="[8]"></a>[8] Umweltbundesamt (2025). Durchschnittlicher CO₂-Fußabdruck pro Kopf in Deutschland. Umweltbundesamt. https://www.umweltbundesamt.de/bild/durchschnittlicher-co2-fussabdruck-pro-kopf-in <br/>
+<a id="[9]"></a>[9] Icha, P., & Lauf, T. (2025). Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix in den Jahren 1990 - 2024. Umweltbundesamt. https://doi.org/10.60810/openumwelt-7844
