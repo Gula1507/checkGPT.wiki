@@ -65,6 +65,10 @@ Um die CO₂-Emissionen zu berechnen, wird der spezifische CO₂-Emissionsfaktor
 **Nicht enthalten**:
 Training, Hardware-Herstellung („embodied energy“) und Endgeräte der Nutzer:innen
 
+Der aktuell berechnete Energieverbrauch bezieht sich ausschließlich auf textbasierte Interaktionen (Prompts und Textausgaben). Nicht berücksichtigt werden derzeit: das Hochladen von Fotos oder Bildern die Analyse von Bildern (Vision-Modelle) das Generieren von Bildern Audio-, Video- oder Sprachfunktionen Dateiverarbeitung (z. B. PDFs, große Dokumente) 
+
+Der Grund dafür ist, dass für multimodale Funktionen (insbesondere Bild- und Videoverarbeitung) keine belastbaren, öffentlich verfügbaren und modellübergreifend vergleichbaren Energiekennzahlen vorliegen. Eine Einbeziehung würde zusätzliche Annahmen erfordern und die Nachvollziehbarkeit der Berechnung verringern.
+
 # 4. Diskussion
 
 > **Vorschlag:** Tasks klassifizieren, möglich?
