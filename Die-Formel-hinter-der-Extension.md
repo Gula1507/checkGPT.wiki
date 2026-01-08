@@ -5,7 +5,7 @@ Willkommen im offiziellen Wiki von Check GPT. Diese Seite dokumentiert die Metho
 Da Anbieter wie OpenAI keine Echtzeit-Daten über den Stromverbrauch ihrer Server bereitstellen, nutzt Check GPT XXX validierte Schätzwege, um Transparenz zu schaffen.
 
 ### A. Community-Schätzung (Standard)
-Diese Methode basiert auf akademischer Forschung und der **XX-Methodik** [XXX].
+Diese Methode basiert auf akademischer Forschung und der **XXXXXX-Methodik** [XXX].
 
 #### **Die Formel:**
 XXXXXX
@@ -28,7 +28,11 @@ Um die abstrakten Wattstunden (Wh) greifbar zu machen, rechnet die Extension den
 | 💡 **Glühbirne (60W)** | - | Entspricht der Laufzeit einer klassischen 60W Birne | [-] |
 | 📱 **Smartphone-Ladung** | - | Kapazität eines Standard-Akkus | [-] |
 
-Weitere Vergleiche, die von C02-Rechner abgefragt werden
+Weitere Vergleichswerte, die z. B. in C02-Rechnern auftauchen:
+- Wohnen
+- Mobilitat
+- Sonstiger Konsum
+- Ernährung
 
 # 3. Features der Extension
 
