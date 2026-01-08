@@ -13,6 +13,7 @@ Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlic
 **Weitere Schätzwerte:**
 
 * **0,4 kWh:** Generierung von 100 Seiten Inhalt aus einem trainierten Modell mit dem vollständigen GPT-3 175B [[7]](#[7]).
+* **Sam Altman’s Schätzung:** Basierend auf einem Blogpost von OpenAI-CEO Sam Altman, wonach eine durchschnittliche ChatGPT-Anfrage etwa 0,34 Wh verbraucht.
 
 ### B. Akademische Berechnung
 Diese Methode basiert auf akademischer Forschung zur Energieeffizienz von Large Language Models und orientiert sich an der EcoLogits-Methodik, die Modelle als Mixture-of-Experts (MoE) betrachtet und den Energieverbrauch tokenbasiert schätzt.
@@ -36,11 +37,6 @@ PUE (Power Usage Effectiveness=Rechenzentrums-Effizienz) = 1,2
  (typischer Wert moderner Rechenzentren)
 
 Token-Schätzung: 1 Token ≈ 4 Zeichen ≈ 0,75 Wörter
-
-### C. Sam Altman’s Schätzung
-Diese Schätzung basiert auf einen Blogpost von OpenAI-CEO Sam Altman, wonach eine durchschnittliche ChatGPT-Anfrage etwa 0,34 Wh Strom verbraucht.
-
-
 
 # 2. Alltagsvergleiche
 
