@@ -5,16 +5,32 @@ Willkommen im offiziellen Wiki von Check GPT. Diese Seite dokumentiert die Metho
 Da Anbieter wie OpenAI keine Echtzeit-Daten über den Stromverbrauch ihrer Server bereitstellen, nutzt Check GPT XXX validierte Schätzwege, um Transparenz zu schaffen.
 
 ### A. Community-Schätzung (Standard)
-Diese Methode basiert auf akademischer Forschung und der **XXXXXX-Methodik** [XXX].
+Diese Methode basiert auf akademischer Forschung zur Energieeffizienz von Large Language Models und orientiert sich an der EcoLogits-Methodik, die Modelle als Mixture-of-Experts (MoE) betrachtet und den Energieverbrauch tokenbasiert schätzt.
 
 #### **Die Formel:**
-XXXXXX
+Energieverbrauch pro Token:
+energyPerToken = α × aktiveParameter + β
+
+Gesamtenergie:
+totalEnergy = Tokens × energyPerToken × PUE
 
 #### **Parameter-Details:**
-XXXXXX
+α (Alpha) = 8,91 × 10⁻⁵ Wh pro Token und Milliarde aktiver Parameter
+
+β (Beta) = 1,43 × 10⁻³ Wh pro Token (Grundlast pro Token)
+
+Aktive Parameter = ca. 60 Mrd.
+ (Annahme: GPT-5-ähnliches MoE-Modell mit ~300 Mrd. Gesamtparametern, davon ~20 % aktiv)
+
+PUE (Power Usage Effectiveness=Rechenzentrums-Effizienz) = 1,2
+ (typischer Wert moderner Rechenzentren)
+
+Token-Schätzung: 1 Token ≈ 4 Zeichen ≈ 0,75 Wörter
 
 ### B. Sam Altman’s Schätzung
-XXXXXX
+Diese Schätzung basiert auf einen Blogpost von OpenAI-CEO Sam Altman, wonach eine durchschnittliche ChatGPT-Anfrage etwa 0,34 Wh Strom verbraucht.
+[Würde ich eher gesagt weglassen weil's nichts wirklich aussagt]
+
 
 ### C. Akademische Schätzung (2,9 Wh pro Prompt)
 Check GPT berechnet den Energieverbrauch auf der Grundlage eines durchschnittlichen Wertes von 2,9 Wh Energie pro Prompt [[1]](#[1]), [[2]](#[2]). Die Größe von Anfragen und Antworten beeinflusst zwar den Energieverbrauch [[3]](#[3]), aber um diese Variablen zu bestimmen, wäre der Zugriff auf Benutzerabfragen notwendig. Um Sicherheits- und Datenschutzbedenken zu reduzieren, haben wir uns entschieden, Durchschnittswerte pro Anfrage zu verwenden. Ähnliche Methoden zur Ermittlung der CO<sub>2</sub>-Emissionen von LLMs auf Basis von Durchschnittswerten pro Anfrage sind gängige Praxis bei der Bewertung der Umweltauswirkungen von Modellen [[4]](#[4]), [[5]](#[5]). Selbst Studien, die zwischen verschiedenen Anfragetypen differenzieren, zeigen jedoch, dass die Textgenerierung und -zusammenfassung, die beiden für GPTFootprint relevanten Typen, einen vergleichbaren durchschnittlichen Energieverbrauch pro Anfrage aufweisen [[6]](#[6]).
@@ -54,7 +70,10 @@ Um die CO₂-Emissionen zu berechnen, wird der spezifische CO₂-Emissionsfaktor
 
 * **Schätzcharakter**: Da die genauen Hardware-Spezifikationen unter Verschluss liegen, handelt es sich um mathematische Näherungswerte.
 * **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
-* **Hardware-Annahme**: XXXXXXXX
+* **Hardware-Annahme**: Moderne GPU-Cluster (z. B. NVIDIA H100-Klasse), hohe Parallelisierung, Batch-Inference
+
+Nicht enthalten:
+Training, Hardware-Herstellung („embodied energy“) und Endgeräte der Nutzer:innen
 
 ### **Fragen zum Datenschutz?**
 Ein Blick in die [Q&A](https://github.com/Gula1507/checkGPT/wiki/Privacy) lohnt sich oft! Nichts gefunden? Dann erstelle gerne ein [Issue](https://github.com/Gula1507/checkGPT/issues).
