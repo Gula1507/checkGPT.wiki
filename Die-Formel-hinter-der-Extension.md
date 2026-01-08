@@ -12,7 +12,7 @@ Energieverbrauch pro Token:
 energyPerToken = α × aktiveParameter + β
 
 Gesamtenergie:
-totalEnergy = OutputTokens × energyPerToken × PUE
+totalEnergy = Tokens × energyPerToken × PUE
 
 #### **Parameter-Details:**
 α (Alpha) = 8,91 × 10⁻⁵ Wh pro Token und Milliarde aktiver Parameter
@@ -58,15 +58,7 @@ Durchschnittlicher CO₂-Fußabdruck pro Person (Stand: 2025/2026): 10,4 Tonnen 
 
 Um die CO₂-Emissionen zu berechnen, wird der spezifische CO₂-Emissionsfaktor für den deutschen Strommix verwendet. Dieser gibt an, wie viel CO₂ pro erzeugter Kilowattstunde Strom ausgestoßen wird. In Deutschland lag dieser Wert im Jahr 2024 bei durchschnittlich 363g CO₂ pro kWh [[9]](#[9]).
 
-
-
-# 3. Features der Extension
-
-* **Echtzeit-Tracking**: Schätzung des Verbrauchs sofort nach Abschluss der Antwort.
-* **Privacy-Modus**: Standardmäßig aktiv: Keine Inhaltsanalyse, nur Durchschnittswerte.
-* **Movable Interface**: Das Overlay kann frei auf dem Bildschirm positioniert werden.
-
-# 4. Wichtige Hinweise und Annahmen
+# 3. Wichtige Hinweise und Annahmen
 
 * **Schätzcharakter**: Da die genauen Hardware-Spezifikationen unter Verschluss liegen, handelt es sich um mathematische Näherungswerte.
 * **Durchschnittswerte**: Durch den Verzicht auf Text-Parsing (Privacy) kann es bei extrem kurzen oder extrem langen Nachrichten zu leichten Abweichungen von der Realität kommen.
@@ -75,10 +67,36 @@ Um die CO₂-Emissionen zu berechnen, wird der spezifische CO₂-Emissionsfaktor
 **Nicht enthalten**:
 Training, Hardware-Herstellung („embodied energy“) und Endgeräte der Nutzer:innen
 
-### **Fragen zum Datenschutz?**
+# 4. Diskussion
+
+<img width="809" height="606" alt="image" src="https://github.com/user-attachments/assets/7a25c2e3-44c1-4aad-8cf1-2fcc7f14e1ae" /> <br/>
+Energieverbrauch in Wattstunden (Wh) für Llama2-70B bei unterschiedlichen Anforderungslängen, Frequenzen und Modellparallelität bei mittlerer Systemauslastung (2K Token pro Sekunde) [[10]](#[10]).
+
+<img width="741" height="230" alt="image" src="https://github.com/user-attachments/assets/540051f6-cc05-405e-9bb9-87ae8b6a2959" /> <br/>
+Art der Aufgabe korreliert stark mit den Emissionen [[6]](#[6]).
+
+**Ergegbisse der Studie [[6]](#[6]):**
+* **Bild schlägt Text:** Bild-Aufgaben verbrauchen massiv mehr Energie als Text-Aufgaben; Bildgenerierung ist der größte Verbraucher.
+* **Generieren ist teuer:** Das Erzeugen neuer Inhalte (Generative AI) ist wesentlich energieintensiver als das bloße Einordnen von Daten (Klassifikation).
+* **Ineffiziente Alleskönner:** Riesige Allzweck-Modelle für simple Aufgaben zu nutzen, verschwendet extrem viel Energie im Vergleich zu kleinen, spezialisierten Modellen.
+* **Größe kostet:** Der CO₂-Ausstoß steigt direkt mit der Modellgröße (Parameter) und der Länge des generierten Textes.
+
+**Bei Fragen-Antworten (QA) - ähnlich zu einer Websuche [[6]](#[6]):**
+* **Spezialisiertes BERT-Modell:** 0,70g CO₂ pro 1.000 Anfragen
+* **Allzweck-Modelle (Flan-T5 Base / BLOOMz):** ca. 2,36g CO₂ pro 1.000 Anfragen (ca. 3-mal mehr)
+
+**Bei Text-Klassifizierung [[6]](#[6]):**
+* **Spezialisiertes BERT-Modell:** 0,32g CO₂
+* **Allzweck-Modelle:** 2,66g (Flan-T5-XL) bzw. 4,67g (BLOOMz-7B) (ca. 14-mal mehr)
+
+**Vorschlag:**
+* **Klassifizierung der 
+
+
+# 5. Fragen zum Datenschutz?
 Ein Blick in die [Q&A](https://github.com/Gula1507/checkGPT/wiki/Privacy) lohnt sich oft! Nichts gefunden? Dann erstelle gerne ein [Issue](https://github.com/Gula1507/checkGPT/issues).
 
-# 5. Quellen (APA)
+# 6. Quellen (APA)
 
 > <a id="[1]"></a>[1] Iea. [n. d.]. Electricity 2024 – analysis. https://www.iea.org/reports/electricity-2024 <br/>
 > <a id="[2]"></a>[2] Graves, N., Larrieu, V., Zhang, Y. T., Peng, J., Nagaraj Rao, V., Liu, Y., & Monroy-Hernández, A. (2025, April). GPTFootprint: Increasing Consumer Awareness of the Environmental Impacts of LLMs. In Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1-16). https://doi.org/10.48550/arXiv.2505.24107 <br/>
@@ -89,3 +107,4 @@ Ein Blick in die [Q&A](https://github.com/Gula1507/checkGPT/wiki/Privacy) lohnt 
 <a id="[7]"></a>[7] Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., ... & Amodei, D. (2020). Language models are few-shot learners. Advances in neural information processing systems, 33, 1877-1901. https://doi.org/10.48550/arXiv.2005.14165
 <a id="[8]"></a>[8] Umweltbundesamt (2025). Durchschnittlicher CO₂-Fußabdruck pro Kopf in Deutschland. Umweltbundesamt. https://www.umweltbundesamt.de/bild/durchschnittlicher-co2-fussabdruck-pro-kopf-in <br/>
 <a id="[9]"></a>[9] Icha, P., & Lauf, T. (2025). Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix in den Jahren 1990 - 2024. Umweltbundesamt. https://doi.org/10.60810/openumwelt-7844
+<a id="[10]"></a>[10] Stojkovic, J., Zhang, C., Goiri, Í., Torrellas, J., & Choukse, E. (2025, March). Dynamollm: Designing llm inference clusters for performance and energy efficiency. In 2025 IEEE International Symposium on High Performance Computer Architecture (HPCA) (pp. 1348-1362). IEEE. https://doi.org/10.1109/HPCA61900.2025.00102
