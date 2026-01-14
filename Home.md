@@ -1,8 +1,8 @@
 ## Willkommen im offiziellen Wiki von CheckGPT!
 
-Hier findest du Antworten auf häufige Fragen zu unserer Berechnungsmethode, der Datenbasis, den Alltagsvergleichen und zum Datenschutz. Falls deine Frage noch offen geblieben ist, stelle diese gerne in einem [GitHub Issue](https://github.com/Gula1507/checkGPT/issues/new), und wir kümmern uns darum.
+Hier erklären wir im Detail, wie CheckGPT rechnet ([Berechnungsmethodik](https://github.com/Gula1507/checkGPT/wiki/1.-Installation-in-Firefox)), woher unsere Daten stammen ([Datenbasis](https://github.com/Gula1507/checkGPT/wiki/3.-Datenbasis)) und wie wir deine Daten schützen ([Datenschutz](https://github.com/Gula1507/checkGPT/wiki/5.-Datenschutz)). Fehlt dir eine Info oder du hast eine Frage? Lass es uns in einem [GitHub Issue](https://github.com/Gula1507/checkGPT/issues/new) wissen und wir ergänzen diese!
 
-**Content**
+**Themenübersicht**
 
 [1. Installation in Firefox](https://github.com/Gula1507/checkGPT/wiki/1.-Installation-in-Firefox)
 
