@@ -14,7 +14,7 @@ Hier erklären wir im Detail, wie CheckGPT rechnet ([Berechnungsmethodik](https:
 
 [5. Diskussion](https://github.com/Gula1507/checkGPT/wiki/5.-Diskussion)
 
-[6. Datenschutz](https://github.com/Gula1507/checkGPT/wiki/5.-Datenschutz)
+[6. Datenschutz](https://github.com/Gula1507/checkGPT/wiki/6.-Datenschutz)
 
 [7. Quellen](https://github.com/Gula1507/checkGPT/wiki/6.-Quellen)
 
