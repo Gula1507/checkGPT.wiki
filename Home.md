@@ -4,7 +4,7 @@ Hier erklären wir im Detail, wie CheckGPT rechnet ([Berechnungsmethodik](https:
 
 **Themenübersicht**
 
-[1. Installation in Firefox](https://github.com/Gula1507/checkGPT/wiki/1.-Installation-in-Firefox)
+[1. Installation in Firefox](https://github.com/Gula1507/checkGPT/wiki/1.-Installation)
 
 [2. Berechnungsmethodik](https://github.com/Gula1507/checkGPT/wiki/2.-Berechnungsmethodik)
 
