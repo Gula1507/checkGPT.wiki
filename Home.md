@@ -12,15 +12,13 @@ Hier erklären wir im Detail, wie CheckGPT rechnet ([Berechnungsmethodik](https:
 
 [4. Alltagsvergleiche](https://github.com/Gula1507/checkGPT/wiki/4.-Alltagsvergleiche)
 
-[5. Diskussion](https://github.com/Gula1507/checkGPT/wiki/5.-Diskussion)
+[5. Datenschutz](https://github.com/Gula1507/checkGPT/wiki/5.-Datenschutz)
 
-[6. Datenschutz](https://github.com/Gula1507/checkGPT/wiki/6.-Datenschutz)
+[6. Technische Umsetzung](https://github.com/Gula1507/checkGPT/wiki/6.-Technische-Umsetzung)
 
-[7. Technische Umsetzung](https://github.com/Gula1507/checkGPT/wiki/7.-Technische-Umsetzung)
+[7. Quellen](https://github.com/Gula1507/checkGPT/wiki/7.-Quellen)
 
-[8. Quellen](https://github.com/Gula1507/checkGPT/wiki/8.-Quellen)
-
-[9. Future Work](https://github.com/Gula1507/checkGPT/wiki/9.-Future-Work)
+[8. Future Work](https://github.com/Gula1507/checkGPT/wiki/8.-Future-Work)
 
 
 
